@@ -1,0 +1,13 @@
+# Backend
+clinic-backend/target/
+clinic-backend/*.log
+
+# Frontend
+clinic-frontend/node_modules/
+clinic-frontend/dist/
+clinic-frontend/.env
+
+# OS
+.DS_Store
+Thumbs.db
+*.log
